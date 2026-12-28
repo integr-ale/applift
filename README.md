@@ -1,4 +1,4 @@
-# Plates
+# AppLift
 
 Offline workout tracker for iPhone: gym, cardio, stretching, mobility, body measurements and macros. Plain HTML, CSS and JavaScript, no server. All data stays in the browser of the phone.
 
