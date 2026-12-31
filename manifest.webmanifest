@@ -1,1 +1,1 @@
-{"name":"AppLift","short_name":"AppLift","start_url":"./","scope":"./","display":"standalone","background_color":"#000000","theme_color":"#000000","icons":[{"src":"owl-192.png","sizes":"192x192","type":"image/png"},{"src":"owl-512.png","sizes":"512x512","type":"image/png"}]}
+{"name":"Swowl","short_name":"Swowl","start_url":"./","scope":"./","display":"standalone","background_color":"#000000","theme_color":"#000000","icons":[{"src":"owl-192.png","sizes":"192x192","type":"image/png"},{"src":"owl-512.png","sizes":"512x512","type":"image/png"}]}
