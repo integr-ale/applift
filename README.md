@@ -1,6 +1,6 @@
-# Swowl
+# AppLift
 
-A swole owl that keeps your training and food diary, offline, on iPhone: gym, cardio, stretching, mobility, body measurements, foods, macros and micronutrients. Plain HTML, CSS and JavaScript, no server. All data stays in the browser of the phone.
+Offline training and food diary for iPhone: gym, cardio, stretching, mobility, body measurements, foods, macros and micronutrients. Plain HTML, CSS and JavaScript, no server. All data stays in the browser of the phone.
 
 Data sources
 - Exercises: [free-exercise-db](https://github.com/yuhonas/free-exercise-db) (public domain), cleaned and extended.
